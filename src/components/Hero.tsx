@@ -142,9 +142,9 @@ export default function Hero({ lang }: { lang: Lang }) {
       )}
 
       {/* Hero content */}
-      <div className="relative z-10 mx-auto max-w-4xl px-6 pt-12 text-center md:pt-16">
+      <div className="relative z-10 mx-auto max-w-5xl px-6 pt-10 text-center md:pt-12">
         <h1
-          className="animate-fade-in-up text-balance text-[clamp(2.4rem,6vw,4.5rem)] font-medium leading-[1.05] tracking-[-0.035em] text-ink"
+          className="animate-fade-in-up text-balance text-[clamp(2.3rem,5vw,3.9rem)] font-medium leading-[1.05] tracking-[-0.035em] text-ink"
           style={{ animationDelay: "0.05s" }}
         >
           {tr(ui.hero.headingPre, lang)}
@@ -153,13 +153,13 @@ export default function Hero({ lang }: { lang: Lang }) {
           <span style={serif}>{tr(ui.hero.headingAccent2, lang)}</span>
         </h1>
         <p
-          className="animate-fade-in-up mx-auto mt-6 max-w-xl text-pretty text-[17px] leading-relaxed text-ink/75"
+          className="animate-fade-in-up mx-auto mt-5 max-w-xl text-pretty text-base leading-relaxed text-ink/75"
           style={{ animationDelay: "0.12s" }}
         >
           {tr(ui.hero.p1, lang)}
         </p>
         <div
-          className="animate-fade-in-up mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center"
+          className="animate-fade-in-up mt-7 flex flex-col items-center gap-3 sm:flex-row sm:justify-center"
           style={{ animationDelay: "0.18s" }}
         >
           <Button variant="primary" href="#contact">
@@ -171,15 +171,15 @@ export default function Hero({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      {/* The valley. `lighten` drops the print's own black into the field, so it has no edge. On a phone it scrolls by itself sideways. */}
-      <div className="hero-valley relative -mt-2 md:-mt-14">
+      {/* The valley: small places in a big landscape. Its black is the field's black and its sides fade, so it has no frame. */}
+      <div className="hero-valley relative mx-auto -mt-6 max-w-[1240px] overflow-hidden md:-mt-12">
         <img
           src="/prints/hero.webp"
           alt=""
-          width={3168}
-          height={1344}
+          width={2600}
+          height={1088}
           fetchPriority="high"
-          className="animate-fade-in-up mx-auto h-[340px] w-auto max-w-none mix-blend-lighten md:h-auto md:w-full md:max-w-[1800px]"
+          className="animate-fade-in-up h-[270px] w-auto max-w-none md:h-auto md:w-full"
           style={{ animationDelay: "0.1s" }}
         />
       </div>

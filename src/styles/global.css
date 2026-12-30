@@ -125,13 +125,17 @@ body {
   }
 }
 
-/* The valley of the first fold: soft edges, and on a phone a slow walk from one product to the next */
-.hero-valley { mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 88%, transparent 100%); }
-@media (max-width: 767px) {
-  .hero-valley img { animation: valleyWalk 24s ease-in-out infinite alternate; opacity: 1; }
-  @keyframes valleyWalk { from { transform: translateX(0); } to { transform: translateX(calc(100vw - 100%)); } }
+/* The valley of the first fold: every side melts into the field. On a phone it is wider than the screen and walks slowly from
+   the first product to the last */
+.hero-valley {
+  mask-image: linear-gradient(to bottom, transparent 0, #000 16%, #000 84%, transparent 100%), linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%);
+  mask-composite: intersect;
 }
-@media (max-width: 767px) and (prefers-reduced-motion: reduce) { .hero-valley img { animation: none; } }
+@media (max-width: 767px) {
+  .hero-valley img { opacity: 1; animation: valleyWalk 26s ease-in-out infinite alternate; }
+  @keyframes valleyWalk { from { transform: translateX(-8%); } to { transform: translateX(calc(100vw - 94%)); } }
+}
+@media (max-width: 767px) and (prefers-reduced-motion: reduce) { .hero-valley img { animation: none; transform: translateX(-8%); } }
 
 /* Film grain */
 .grain::after {
