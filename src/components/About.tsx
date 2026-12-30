@@ -1,24 +1,11 @@
 import { useInViewAnimation } from "../hooks/useInViewAnimation";
-import { enabledProjects, projects } from "../data/projects";
 import { tr, type Lang } from "../i18n/config";
 import { ui } from "../i18n/ui";
 
 const serif = { fontFamily: "'PPMondwest', serif" };
 
-// Count shown products; the "+" hints at projects not (yet) on the site.
-const productCount = `${enabledProjects.length}${
-  projects.length > enabledProjects.length ? "+" : ""
-}`;
-
 export default function About({ lang }: { lang: Lang }) {
   const { ref, isInView } = useInViewAnimation();
-
-  const stats = [
-    { value: productCount, label: tr(ui.about.statProductsLabel, lang) },
-    { value: "3", label: tr(ui.about.statIndustriesLabel, lang) },
-    { value: "24/7", label: tr(ui.about.statUptimeLabel, lang) },
-    { value: "2026", label: tr(ui.about.statFoundedLabel, lang) },
-  ];
 
   const tech = [
     "React", "Next.js", "NestJS", "React Native", "Expo",
@@ -46,28 +33,6 @@ export default function About({ lang }: { lang: Lang }) {
           <p className="mt-8 text-sm italic text-ink/65">
             {tr(ui.about.attribution, lang)}
           </p>
-        </div>
-
-        {/* Stats row */}
-        <div
-          className={`mt-24 grid grid-cols-2 gap-8 md:grid-cols-4 ${
-            isInView ? "animate-fade-in-up" : "opacity-0"
-          }`}
-          style={{ animationDelay: "0.3s" }}
-        >
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center">
-              <span
-                className="block text-5xl tracking-tight text-ink md:text-6xl"
-                style={serif}
-              >
-                {stat.value}
-              </span>
-              <span className="mt-2 block text-xs font-medium uppercase tracking-widest text-ink/65">
-                {stat.label}
-              </span>
-            </div>
-          ))}
         </div>
 
         {/* Tech marquee */}

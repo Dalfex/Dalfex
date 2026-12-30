@@ -18,13 +18,13 @@ export const ui = {
     closeMenu: { en: "Close menu", es: "Cerrar menú" } satisfies Localized,
   },
   hero: {
-    headingPre: { en: "Build the ", es: "Construye la " } satisfies Localized,
-    headingAccent1: { en: "next wave,", es: "próxima ola," } satisfies Localized,
-    headingMid: { en: " the ", es: " " } satisfies Localized,
-    headingAccent2: { en: "bold way.", es: "con audacia." } satisfies Localized,
+    headingPre: { en: "We build our own products. ", es: "Creamos nuestros productos. " } satisfies Localized,
+    headingAccent1: { en: "And yours", es: "Y también" } satisfies Localized,
+    headingMid: { en: " ", es: " " } satisfies Localized,
+    headingAccent2: { en: "too.", es: "el tuyo." } satisfies Localized,
     p1: {
-      en: "We are a studio in Colombia. We design, build and launch our own digital products, and we can build yours.",
-      es: "Somos un estudio en Colombia. Diseñamos, construimos y lanzamos nuestros propios productos digitales, y podemos hacer el tuyo.",
+      en: "A software studio in Colombia. Daclipy makes videos, Dabitu builds habits and DaLynk helps shops sell. If you have an idea, we design it, build it and launch it with you.",
+      es: "Somos un estudio de software en Colombia. Daclipy hace videos, Dabitu crea hábitos y DaLynk ayuda a vender a los negocios. Si tienes una idea, la diseñamos, la construimos y la lanzamos contigo.",
     } satisfies Localized,
     ctaPrimary: { en: "Start a project", es: "Inicia un proyecto" } satisfies Localized,
     ctaSecondary: { en: "View projects", es: "Ver proyectos" } satisfies Localized,
@@ -46,33 +46,23 @@ export const ui = {
   },
   about: {
     eyebrow: { en: "About Dalfex", es: "Sobre Dalfex" } satisfies Localized,
-    quotePre: { en: '"We started ', es: '"Empezamos ' } satisfies Localized,
+    quotePre: { en: 'We started ', es: 'Empezamos ' } satisfies Localized,
     quotePost: {
-      en: " because we believe the best digital products come from studios that build their own — not agencies that only build for others.\"",
-      es: " porque creemos que los mejores productos digitales nacen de estudios que construyen los suyos — no de agencias que solo construyen para otros.\"",
+      en: " to build our own products. What we learn from them goes into yours.",
+      es: " para hacer nuestros propios productos. Lo que aprendemos con ellos lo ponemos en el tuyo.",
     } satisfies Localized,
     attribution: {
-      en: "— Daniel Alférez, Founder",
-      es: "— Daniel Alférez, Fundador",
+      en: "Daniel Alférez, Founder",
+      es: "Daniel Alférez, Fundador",
     } satisfies Localized,
-    statProductsLabel: {
-      en: "Products in development",
-      es: "Productos en desarrollo",
-    } satisfies Localized,
-    statIndustriesLabel: { en: "Industries served", es: "Industrias atendidas" } satisfies Localized,
-    statUptimeLabel: {
-      en: "AI automation uptime",
-      es: "Disponibilidad de automatización IA",
-    } satisfies Localized,
-    statFoundedLabel: { en: "Founded in Colombia", es: "Fundado en Colombia" } satisfies Localized,
   },
   contact: {
     eyebrow: { en: "Start a project", es: "Inicia un proyecto" } satisfies Localized,
     headingPre: { en: "Have an idea? ", es: "¿Tienes una idea? " } satisfies Localized,
     headingAccent: { en: "Let's make it real.", es: "Hagámosla realidad." } satisfies Localized,
     description: {
-      en: "Whether it's a SaaS platform, a mobile app, or an AI-powered workflow — we'd love to hear what you're building.",
-      es: "Ya sea una plataforma SaaS, una app móvil o un flujo con IA — nos encantaría saber qué estás construyendo.",
+      en: "An online store, a mobile app or a tool with AI. Tell us what you need and we will tell you how we would build it.",
+      es: "Una tienda en línea, una app o una herramienta con IA. Cuéntanos qué necesitas y te decimos cómo lo haríamos.",
     } satisfies Localized,
   },
   footer: {

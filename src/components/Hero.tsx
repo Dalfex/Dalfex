@@ -148,6 +148,7 @@ export default function Hero({ lang }: { lang: Lang }) {
           style={{ animationDelay: "0.05s" }}
         >
           {tr(ui.hero.headingPre, lang)}
+          <br />
           <span style={serif}>{tr(ui.hero.headingAccent1, lang)}</span>
           {tr(ui.hero.headingMid, lang)}
           <span style={serif}>{tr(ui.hero.headingAccent2, lang)}</span>

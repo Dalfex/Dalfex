@@ -69,8 +69,8 @@ export const projects: Project[] = [
       es: "E-commerce, agenda de citas, inventario, pagos — herramientas modulares para negocios que escalan rápido en Colombia y más allá.",
     },
     description: {
-      en: "Modular multi-tenant SaaS for Colombian businesses. E-commerce, clinic booking, WhatsApp integration, payments — one dashboard.",
-      es: "SaaS multi-tenant modular para negocios colombianos. E-commerce, reservas de citas, WhatsApp, pagos — un solo panel.",
+      en: "An online store, bookings and WhatsApp in one place, with payments in pesos. Made for shops, clinics and salons in Colombia.",
+      es: "Tienda en línea, citas y WhatsApp en un solo lugar, con pagos en pesos. Hecho para tiendas, clínicas y salones de Colombia.",
     },
     tags: ["Next.js", "NestJS", "PostgreSQL"],
     status: { en: "In Development", es: "En desarrollo" },
@@ -113,11 +113,11 @@ export const projects: Project[] = [
       es: "App móvil offline-first para tu crecimiento personal. Rachas de hábitos, gym, meditación y finanzas personales — todo en tu bolsillo.",
     },
     description: {
-      en: "Track daily habits with streaks and build financial awareness. Offline-first mobile app designed for self-improvement.",
-      es: "Registra hábitos diarios con rachas y mejora tu conciencia financiera. App móvil offline-first diseñada para el crecimiento personal.",
+      en: "Bitu keeps you company while you build habits: training, meditating or saving. Works without internet.",
+      es: "Bitu te acompaña mientras creas hábitos: entrenar, meditar o ahorrar. Funciona sin internet.",
     },
     tags: ["Swift", "SwiftUI", "GRDB"],
-    status: { en: "MVP Ready", es: "MVP listo" },
+    status: { en: "Coming soon", es: "Pronto" },
     color: "#33261A",
   },
   {
