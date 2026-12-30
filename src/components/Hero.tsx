@@ -9,9 +9,9 @@ import { ui } from "../i18n/ui";
 const serif = { fontFamily: "'PPMondwest', serif" };
 
 /**
- * The first fold: the copy on plain night, and right under it the valley where the three products live, at full strength.
- * Nothing is printed over the drawing and nothing dims it (owner, 2026-12-29: "casi no se ve"). It is a night scene, so the
- * fold wears the dark inks on either theme.
+ * The first fold: the copy on plain field, and right under it the valley, at full strength. Nothing is printed over the drawing
+ * and nothing dims it (owner, 2026-12-29: "casi no se ve"). Two prints of the same place: morning ink on paper for the light
+ * theme, dusk for the dark one. Each print's background is exactly its theme's field.
  */
 export default function Hero({ lang }: { lang: Lang }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -31,7 +31,7 @@ export default function Hero({ lang }: { lang: Lang }) {
   ];
 
   return (
-    <section className="dark relative overflow-hidden bg-field text-ink">
+    <section className="relative overflow-hidden bg-field text-ink">
       {/* Nav */}
       <nav className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-6 py-5 md:px-8">
         <a
@@ -63,7 +63,7 @@ export default function Hero({ lang }: { lang: Lang }) {
 
         <div className="flex items-center gap-4">
           <ThemeToggle className="hidden md:flex" />
-          <LangToggle lang={lang} dark className="hidden md:flex" />
+          <LangToggle lang={lang} className="hidden md:flex" />
           <span className="hidden sm:block">
             <Button variant="primary" href="#contact">
               {tr(ui.nav.cta, lang)}
@@ -135,7 +135,7 @@ export default function Hero({ lang }: { lang: Lang }) {
             </span>
             <div className="flex items-center gap-2">
               <ThemeToggle />
-              <LangToggle lang={lang} dark />
+              <LangToggle lang={lang} />
             </div>
           </div>
         </div>
@@ -173,15 +173,18 @@ export default function Hero({ lang }: { lang: Lang }) {
 
       {/* The valley: small places in a big landscape. Its black is the field's black and its sides fade, so it has no frame. */}
       <div className="hero-valley relative mx-auto -mt-6 max-w-[1240px] overflow-hidden md:-mt-12">
-        <img
-          src="/prints/hero.webp"
-          alt=""
-          width={2600}
-          height={1088}
-          fetchPriority="high"
-          className="animate-fade-in-up h-[270px] w-auto max-w-none md:h-auto md:w-full"
-          style={{ animationDelay: "0.1s" }}
-        />
+        {(["day", "dusk"] as const).map((time) => (
+          <img
+            key={time}
+            src={time === "day" ? "/prints/hero-day.webp" : "/prints/hero.webp"}
+            alt=""
+            width={2600}
+            height={1088}
+            loading="lazy"
+            className={`${time === "day" ? "dark:hidden" : "hidden dark:block"} animate-fade-in-up h-[270px] w-auto max-w-none md:h-auto md:w-full`}
+            style={{ animationDelay: "0.1s" }}
+          />
+        ))}
       </div>
     </section>
   );
