@@ -45,7 +45,7 @@ export default function Hero({ lang }: { lang: Lang }) {
       >
         <div className="absolute inset-x-0 bottom-0 h-[150%]">
           <img
-            src="/prints/hero.png"
+            src="/prints/hero.webp"
             alt=""
             className="h-full w-full object-cover object-bottom opacity-[0.32] dark:opacity-100"
           />
