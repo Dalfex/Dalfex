@@ -20,15 +20,15 @@ export default function FloatingNav({ lang }: { lang: Lang }) {
           : "translate-y-4 opacity-0 pointer-events-none"
       }`}
     >
-      <div className="flex items-center gap-3 rounded-full border border-ink/15 bg-panel/90 px-2 py-2 shadow-[0_4px_24px_rgba(0,0,0,0.45)] backdrop-blur-xl">
-        <img src="/logo-mark.svg" alt="" className="mx-1.5 h-6 w-6 dark:hidden" />
-        <img src="/logo-mark-light.svg" alt="" className="hidden mx-1.5 h-6 w-6 dark:block" />
+      <div className="flex w-max items-center gap-2 rounded-full border border-ink/15 bg-panel/90 p-1.5 shadow-[0_4px_24px_rgba(0,0,0,0.45)] backdrop-blur-xl">
+        <img src="/logo-mark.svg" alt="" className="ml-2.5 mr-1 h-5 w-5 dark:hidden" />
+        <img src="/logo-mark-light.svg" alt="" className="hidden ml-2.5 mr-1 h-5 w-5 dark:block" />
         <a
           href="#contact"
-          className="flex items-center gap-2 rounded-full bg-ink px-5 py-2 text-sm font-medium text-field transition-colors hover:opacity-90"
+          className="flex items-center gap-2 whitespace-nowrap rounded-full bg-ink px-4 py-2 text-sm font-medium text-field transition-colors hover:opacity-90"
         >
           {tr(ui.nav.cta, lang)}
-          <ArrowUpRight className="h-3.5 w-3.5" />
+          <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
         </a>
       </div>
     </div>
