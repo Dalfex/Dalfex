@@ -39,8 +39,8 @@ export default function Hero({ lang }: { lang: Lang }) {
           className="flex items-center gap-2.5"
           aria-label="Dalfex"
         >
-          <img src="/logo-mark.svg" alt="" className="h-8 w-8 dark:hidden md:h-9 md:w-9" />
-          <img src="/logo-mark-light.svg" alt="" className="hidden h-8 w-8 dark:block md:h-9 md:w-9" />
+          <img src="/logo-mark.svg" alt="" className="h-7 w-7 dark:hidden" />
+          <img src="/logo-mark-light.svg" alt="" className="hidden h-7 w-7 dark:block" />
           <span
             className="text-[28px] tracking-tight text-ink md:text-[32px]"
             style={serif}
@@ -91,8 +91,8 @@ export default function Hero({ lang }: { lang: Lang }) {
               aria-label="Dalfex"
               onClick={() => setMenuOpen(false)}
             >
-              <img src="/logo-mark.svg" alt="" className="h-8 w-8 dark:hidden" />
-              <img src="/logo-mark-light.svg" alt="" className="hidden h-8 w-8 dark:block" />
+              <img src="/logo-mark.svg" alt="" className="h-7 w-7 dark:hidden" />
+              <img src="/logo-mark-light.svg" alt="" className="hidden h-7 w-7 dark:block" />
               <span className="text-[28px] tracking-tight text-ink" style={serif}>
                 Dalfex<sup className="text-[10px] text-accent">&reg;</sup>
               </span>

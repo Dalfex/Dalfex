@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="dalynk-mark-title dalynk-mark-description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="dalynk-mark-title">
   <title id="dalynk-mark-title">DaLynk</title>
-  <desc id="dalynk-mark-description">Two paths form an arch above a connected central node.</desc>
-  <rect width="128" height="128" rx="30" fill="#071018"/>
-  <path d="M29 98V59c0-20 15.5-36 35-36" fill="none" stroke="#E8D8C4" stroke-width="12" stroke-linecap="round"/>
-  <path d="M99 98V59c0-20-15.5-36-35-36" fill="none" stroke="#68D4CC" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="64" cy="72" r="11" fill="#071018" stroke="#F4EEE4" stroke-width="6"/>
-  <circle cx="64" cy="72" r="4" fill="#68D4CC"/>
+  <!-- Two half moons that meet: a business and its customer. -->
+  <rect width="128" height="128" rx="30" fill="#0B0B0D"/>
+  <path d="M62 22a29.5 29.5 0 0 0 0 59z" fill="#F2EDE4"/>
+  <path d="M66 47a29.5 29.5 0 0 1 0 59z" fill="#F2EDE4"/>
 </svg>

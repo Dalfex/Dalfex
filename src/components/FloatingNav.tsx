@@ -21,8 +21,8 @@ export default function FloatingNav({ lang }: { lang: Lang }) {
       }`}
     >
       <div className="flex items-center gap-3 rounded-full border border-ink/15 bg-panel/90 px-2 py-2 shadow-[0_4px_24px_rgba(0,0,0,0.45)] backdrop-blur-xl">
-        <img src="/logo-mark.svg" alt="" className="h-9 w-9 rounded-[10px] dark:hidden" />
-        <img src="/logo-mark-light.svg" alt="" className="hidden h-9 w-9 rounded-[10px] dark:block" />
+        <img src="/logo-mark.svg" alt="" className="mx-1.5 h-6 w-6 dark:hidden" />
+        <img src="/logo-mark-light.svg" alt="" className="hidden mx-1.5 h-6 w-6 dark:block" />
         <a
           href="#contact"
           className="flex items-center gap-2 rounded-full bg-ink px-5 py-2 text-sm font-medium text-field transition-colors hover:opacity-90"
