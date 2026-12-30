@@ -101,6 +101,7 @@ export const projects: Project[] = [
   {
     enabled: true,
     name: "Dabitu",
+    url: "https://dabitu.dalfex.com",
     logo: "/project-logos/dabitu.webp",
     image: "/prints/project-dabitu.webp",
     subtitle: { en: "Habits & Personal Finance", es: "Hábitos y finanzas personales" },
