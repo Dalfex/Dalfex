@@ -47,6 +47,8 @@ export interface Project {
   color: string;
   /** Optional real screenshot URL. When omitted, a branded placeholder shows. */
   image?: string;
+  /** The product's own site, when it is open to the public. */
+  url?: string;
 }
 
 export const projects: Project[] = [
@@ -76,23 +78,24 @@ export const projects: Project[] = [
   },
   {
     enabled: true,
-    name: "DaClipLab",
-    logo: "/project-logos/dacliplab.webp",
-    image: "/prints/project-dacliplab.png",
-    subtitle: { en: "AI-Powered Shorts Factory", es: "Fábrica de shorts con IA" },
+    name: "Daclipy",
+    url: "https://daclipy.com",
+    logo: "/project-logos/daclipy.png",
+    image: "/prints/project-daclipy.png",
+    subtitle: { en: "Videos for your channel, made with AI", es: "Videos para tu canal, hechos con IA" },
     icon: Film,
     serviceTitle: { en: "AI Video Creation", es: "Creación de video con IA" },
-    accent: { en: "next wave", es: "nueva ola" },
+    accent: { en: "ready to post", es: "listo para publicar" },
     serviceDescription: {
-      en: "From concept to publish-ready video in minutes. Our AI platform is the next wave in content production — no editing suite, no render farm, no friction.",
-      es: "Del concepto al video listo para publicar en minutos. Nuestra plataforma de IA es la nueva ola en producción de contenido — sin editor, sin render farm, sin fricción.",
+      en: "Write an idea and get a video ready to post: script, voice, 2D or 3D pictures and music, with an editor to change whatever you want.",
+      es: "Escribe una idea y recibe un video listo para publicar: guion, voz, imágenes en 2D o 3D y música, con un editor para cambiar lo que quieras.",
     },
     description: {
-      en: "Turn any idea into polished short-form videos. Automated pipeline from script to render with AI generation, channel management, and autopilot mode.",
-      es: "Convierte cualquier idea en videos cortos pulidos. Pipeline automatizado del guion al render con generación por IA, gestión de canales y modo autopiloto.",
+      en: "Turn an idea into a finished video for YouTube, TikTok and other networks. It designs your channel, writes the script, adds the voice and draws every scene in 2D or 3D.",
+      es: "Convierte una idea en un video terminado para YouTube, TikTok y otras redes. Diseña tu canal, escribe el guion, pone la voz y dibuja cada escena en 2D o 3D.",
     },
-    tags: ["FastAPI", "Next.js", "AI/ML", "Video Processing"],
-    status: { en: "In Development", es: "En desarrollo" },
+    tags: ["Next.js", "NestJS", "Three.js", "Python"],
+    status: { en: "Live", es: "Disponible" },
     color: "#16324A",
   },
   {

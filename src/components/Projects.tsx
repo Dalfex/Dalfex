@@ -109,7 +109,13 @@ export default function Projects({ lang }: { lang: Lang }) {
                         className="text-3xl font-medium tracking-tight text-ink md:text-4xl"
                         style={serif}
                       >
-                        {project.name}
+                        {project.url ? (
+                          <a href={project.url} target="_blank" rel="noopener" className="underline-offset-4 hover:underline">
+                            {project.name}
+                          </a>
+                        ) : (
+                          project.name
+                        )}
                       </h3>
                       <p className="mt-1 text-sm font-medium text-ink/40">
                         {tr(project.subtitle, lang)}
