@@ -42,6 +42,13 @@ const organizationSchema = {
         var t = localStorage.getItem("theme");
         var dark = t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
         if (dark) document.documentElement.classList.add("dark");
+        // The cover print of this theme starts loading at once
+        if (/^\/(es\/?)?$/.test(location.pathname)) {
+          var l = document.createElement("link");
+          l.rel = "preload"; l.as = "image"; l.type = "image/avif"; l.fetchPriority = "high";
+          l.href = dark ? "/prints/hero.avif" : "/prints/hero-day.avif";
+          document.head.appendChild(l);
+        }
       })();
     </script>
     <link rel="canonical" href={canonical} />

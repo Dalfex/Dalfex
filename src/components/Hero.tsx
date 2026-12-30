@@ -176,10 +176,10 @@ export default function Hero({ lang }: { lang: Lang }) {
         {(["day", "dusk"] as const).map((time) => (
           <img
             key={time}
-            src={time === "day" ? "/prints/hero-day.webp" : "/prints/hero.webp"}
+            src={time === "day" ? "/prints/hero-day.avif" : "/prints/hero.avif"}
             alt=""
-            width={2600}
-            height={1088}
+            width={2000}
+            height={837}
             loading="lazy"
             className={`${time === "day" ? "dark:hidden" : "hidden dark:block"} animate-fade-in-up h-[270px] w-auto max-w-none md:h-auto md:w-full`}
             style={{ animationDelay: "0.1s" }}
