@@ -73,6 +73,7 @@ export const projects: Project[] = [
       es: "Tienda en línea, citas y WhatsApp en un solo lugar, con pagos en pesos. Hecho para tiendas, clínicas y salones de Colombia.",
     },
     tags: ["Next.js", "NestJS", "PostgreSQL"],
+    url: "https://dalynk.dalfex.com",
     status: { en: "In Development", es: "En desarrollo" },
     color: "#051A24",
   },

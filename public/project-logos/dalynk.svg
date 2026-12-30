@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="dalynk-mark-title">
-  <title id="dalynk-mark-title">DaLynk</title>
-  <!-- Two half moons that meet: a business and its customer. -->
-  <rect width="128" height="128" rx="30" fill="#0E4A3B"/>
-  <path d="M62 22a29.5 29.5 0 0 0 0 59z" fill="#FCFCFA"/>
-  <path d="M66 47a29.5 29.5 0 0 1 0 59z" fill="#B9CBBF"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="dalynk-mark-title"><title id="dalynk-mark-title">DaLynk</title><rect width="128" height="128" rx="28" fill="#0E4A3B"/><g transform="translate(31.24 20.32) scale(.52)"><path fill="#fff" d="M59 0A59 59 0 0 0 59 118Z"/><path fill="#8FB3A0" d="M67 50A59 59 0 0 1 67 168Z"/></g></svg>
