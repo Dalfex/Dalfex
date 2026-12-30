@@ -9,14 +9,9 @@ import { ui } from "../i18n/ui";
 const serif = { fontFamily: "'PPMondwest', serif" };
 
 /**
- * The first fold, printed dark.
- *
- * The riso valley hangs behind everything as the room's atmosphere — its
- * bottom third is printed near-black on purpose, so the copy sits on ink
- * rather than on artwork, and the scrim only finishes what the print
- * starts. A caption strip under the fold treats the whole thing as an
- * edition: DALFEX STUDIO · No. 001 — the registered mark of a studio that
- * prints what it builds.
+ * The first fold: the copy on plain night, and right under it the valley where the three products live, at full strength.
+ * Nothing is printed over the drawing and nothing dims it (owner, 2026-12-29: "casi no se ve"). It is a night scene, so the
+ * fold wears the dark inks on either theme.
  */
 export default function Hero({ lang }: { lang: Lang }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -36,30 +31,7 @@ export default function Hero({ lang }: { lang: Lang }) {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-field">
-      {/* The valley print, pinned low so its cream sky crops away above the
-          fold and the near-black foreground carries the copy. */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-full overflow-hidden"
-      >
-        <div className="absolute inset-x-0 bottom-0 h-[150%]">
-          <img
-            src="/prints/hero.webp"
-            alt=""
-            className="h-full w-full object-cover object-bottom opacity-[0.32] dark:opacity-100"
-          />
-        </div>
-        <span className="grain-riso" />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(ellipse 60% 42% at 50% 38%, color-mix(in srgb, var(--tk-field) 78%, transparent) 0%, color-mix(in srgb, var(--tk-field) 55%, transparent) 58%, color-mix(in srgb, var(--tk-field) 25%, transparent) 100%), linear-gradient(to bottom, color-mix(in srgb, var(--tk-field) 60%, transparent) 0%, color-mix(in srgb, var(--tk-field) 20%, transparent) 30%, color-mix(in srgb, var(--tk-field) 65%, transparent) 72%, var(--tk-field) 97%)",
-          }}
-        />
-      </div>
-
+    <section className="dark relative overflow-hidden bg-field text-ink">
       {/* Nav */}
       <nav className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-6 py-5 md:px-8">
         <a
@@ -92,9 +64,11 @@ export default function Hero({ lang }: { lang: Lang }) {
         <div className="flex items-center gap-4">
           <ThemeToggle className="hidden md:flex" />
           <LangToggle lang={lang} dark className="hidden md:flex" />
-          <Button variant="primary" href="#contact" className="hidden sm:inline-flex">
-            {tr(ui.nav.cta, lang)}
-          </Button>
+          <span className="hidden sm:block">
+            <Button variant="primary" href="#contact">
+              {tr(ui.nav.cta, lang)}
+            </Button>
+          </span>
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
@@ -168,33 +142,25 @@ export default function Hero({ lang }: { lang: Lang }) {
       )}
 
       {/* Hero content */}
-      <div className="relative z-10 mx-auto max-w-2xl px-6 pt-16 pb-10 text-center md:pt-24">
+      <div className="relative z-10 mx-auto max-w-4xl px-6 pt-12 text-center md:pt-16">
         <h1
-          className="animate-fade-in-up text-[clamp(2rem,5.5vw,3rem)] font-medium leading-[1.15] tracking-tight text-ink"
-          style={{ animationDelay: "0.08s" }}
+          className="animate-fade-in-up text-balance text-[clamp(2.4rem,6vw,4.5rem)] font-medium leading-[1.05] tracking-[-0.035em] text-ink"
+          style={{ animationDelay: "0.05s" }}
         >
           {tr(ui.hero.headingPre, lang)}
           <span style={serif}>{tr(ui.hero.headingAccent1, lang)}</span>
           {tr(ui.hero.headingMid, lang)}
           <span style={serif}>{tr(ui.hero.headingAccent2, lang)}</span>
         </h1>
-
-        <div
-          className="animate-fade-in-up mt-8 space-y-4 text-[15px] leading-relaxed text-ink/65"
-          style={{ animationDelay: "0.16s" }}
+        <p
+          className="animate-fade-in-up mx-auto mt-6 max-w-xl text-pretty text-[17px] leading-relaxed text-ink/75"
+          style={{ animationDelay: "0.12s" }}
         >
-          <p>{tr(ui.hero.p1, lang)}</p>
-          <p>{tr(ui.hero.p2, lang)}</p>
-          <p>
-            {tr(ui.hero.p3Pre, lang)}
-            <span style={serif}>{tr(ui.hero.p3Accent, lang)}</span>
-            {tr(ui.hero.p3Post, lang)}
-          </p>
-        </div>
-
+          {tr(ui.hero.p1, lang)}
+        </p>
         <div
-          className="animate-fade-in-up mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center"
-          style={{ animationDelay: "0.24s" }}
+          className="animate-fade-in-up mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center"
+          style={{ animationDelay: "0.18s" }}
         >
           <Button variant="primary" href="#contact">
             {tr(ui.hero.ctaPrimary, lang)}
@@ -205,17 +171,17 @@ export default function Hero({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      {/* Edition strip: the fold, signed like a print. */}
-      <div
-        aria-hidden="true"
-        className="animate-fade-in-up relative z-10 mx-auto flex max-w-6xl items-center justify-between px-6 pb-8 pt-16 font-mono text-[10px] uppercase tracking-[0.24em] text-ink/35 md:px-8"
-        style={{ animationDelay: "0.32s" }}
-      >
-        <span>Dalfex studio</span>
-        <span className="hidden sm:inline">Bogotá · est. 2026</span>
-        <span style={serif} className="text-[13px] normal-case tracking-normal">
-          No.<span className="text-accent"> 001</span>
-        </span>
+      {/* The valley. `lighten` drops the print's own black into the field, so it has no edge. On a phone it scrolls by itself sideways. */}
+      <div className="hero-valley relative -mt-2 md:-mt-14">
+        <img
+          src="/prints/hero.webp"
+          alt=""
+          width={3168}
+          height={1344}
+          fetchPriority="high"
+          className="animate-fade-in-up mx-auto h-[340px] w-auto max-w-none mix-blend-lighten md:h-auto md:w-full md:max-w-[1800px]"
+          style={{ animationDelay: "0.1s" }}
+        />
       </div>
     </section>
   );

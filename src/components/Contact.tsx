@@ -28,7 +28,7 @@ export default function Contact({ lang }: { lang: Lang }) {
         </div>
         <div className="relative">
         <div className={`${isInView ? "animate-fade-in-up" : "opacity-0"}`}>
-          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-ink/45">
+          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-ink/65">
             {tr(ui.contact.eyebrow, lang)}
           </p>
           <h2 className="text-[clamp(2rem,5vw,3.5rem)] font-medium leading-[1.1] tracking-tight text-ink">

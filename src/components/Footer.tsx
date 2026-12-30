@@ -47,7 +47,7 @@ export default function Footer({ lang }: { lang: Lang }) {
                 Dalfex<sup className="text-[10px] text-accent">&reg;</sup>
               </span>
             </a>
-            <p className="mt-2 max-w-xs text-sm text-ink/40">
+            <p className="mt-2 max-w-xs text-sm text-ink/65">
               {tr(ui.footer.tagline1, lang)}
               <br />
               {tr(ui.footer.tagline2, lang)}
@@ -66,7 +66,7 @@ export default function Footer({ lang }: { lang: Lang }) {
                   <a
                     key={link.label}
                     href={link.href}
-                    className="text-sm text-ink/40 transition-colors hover:text-ink"
+                    className="text-sm text-ink/65 transition-colors hover:text-ink"
                   >
                     {link.label}
                   </a>
@@ -82,7 +82,7 @@ export default function Footer({ lang }: { lang: Lang }) {
                   <a
                     key={link.label}
                     href={link.href}
-                    className="text-sm text-ink/40 transition-colors hover:text-ink"
+                    className="text-sm text-ink/65 transition-colors hover:text-ink"
                   >
                     {link.label}
                   </a>

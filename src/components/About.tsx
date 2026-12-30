@@ -35,7 +35,7 @@ export default function About({ lang }: { lang: Lang }) {
             isInView ? "animate-fade-in-up" : "opacity-0"
           }`}
         >
-          <p className="mb-8 font-mono text-xs uppercase tracking-widest text-ink/45">
+          <p className="mb-8 font-mono text-xs uppercase tracking-widest text-ink/65">
             {tr(ui.about.eyebrow, lang)}
           </p>
           <blockquote className="text-[clamp(1.5rem,4vw,2.8rem)] font-medium leading-[1.25] tracking-tight text-ink">
@@ -43,7 +43,7 @@ export default function About({ lang }: { lang: Lang }) {
             <span style={serif}>Dalfex</span>
             {tr(ui.about.quotePost, lang)}
           </blockquote>
-          <p className="mt-8 text-sm italic text-ink/45">
+          <p className="mt-8 text-sm italic text-ink/65">
             {tr(ui.about.attribution, lang)}
           </p>
         </div>
@@ -63,7 +63,7 @@ export default function About({ lang }: { lang: Lang }) {
               >
                 {stat.value}
               </span>
-              <span className="mt-2 block text-xs font-medium uppercase tracking-widest text-ink/35">
+              <span className="mt-2 block text-xs font-medium uppercase tracking-widest text-ink/65">
                 {stat.label}
               </span>
             </div>
@@ -81,7 +81,7 @@ export default function About({ lang }: { lang: Lang }) {
             {[...tech, ...tech].map((t, i) => (
               <span
                 key={`${t}-${i}`}
-                className="whitespace-nowrap text-xl tracking-tight text-ink/[0.14] md:text-3xl"
+                className="whitespace-nowrap text-xl tracking-tight text-ink/65 md:text-3xl"
                 style={{ fontFamily: "'PPMondwest', serif" }}
               >
                 {t}

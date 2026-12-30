@@ -23,18 +23,8 @@ export const ui = {
     headingMid: { en: " the ", es: " " } satisfies Localized,
     headingAccent2: { en: "bold way.", es: "con audacia." } satisfies Localized,
     p1: {
-      en: "Dalfex is a Colombia-based tech studio building AI-powered SaaS, mobile apps, and intelligent automation from the ground up.",
-      es: "Dalfex es un estudio tecnológico colombiano que construye SaaS con IA, apps móviles y automatización inteligente desde cero.",
-    } satisfies Localized,
-    p2: {
-      en: "We don't consult — we ship. Every product we build is designed to solve real problems across healthcare, commerce, social, and content creation.",
-      es: "No asesoramos — lanzamos. Cada producto que construimos resuelve problemas reales en salud, comercio, social y creación de contenido.",
-    } satisfies Localized,
-    p3Pre: { en: "From ", es: "De " } satisfies Localized,
-    p3Accent: { en: "idea to launch", es: "la idea al lanzamiento" } satisfies Localized,
-    p3Post: {
-      en: ", we handle the full stack: design, engineering, AI, and deployment.",
-      es: ", nos encargamos de todo: diseño, ingeniería, IA y despliegue.",
+      en: "We are a studio in Colombia. We design, build and launch our own digital products, and we can build yours.",
+      es: "Somos un estudio en Colombia. Diseñamos, construimos y lanzamos nuestros propios productos digitales, y podemos hacer el tuyo.",
     } satisfies Localized,
     ctaPrimary: { en: "Start a project", es: "Inicia un proyecto" } satisfies Localized,
     ctaSecondary: { en: "View projects", es: "Ver proyectos" } satisfies Localized,

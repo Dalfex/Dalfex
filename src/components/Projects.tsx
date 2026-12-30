@@ -21,7 +21,7 @@ export default function Projects({ lang }: { lang: Lang }) {
       <div ref={ref} className="mx-auto max-w-[1200px] px-6 md:px-8">
         {/* Header */}
         <div className={`mb-16 ${isInView ? "animate-fade-in-up" : "opacity-0"}`}>
-          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-ink/45">
+          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-ink/65">
             {tr(ui.projects.eyebrow, lang)}
           </p>
           <h2 className="max-w-xl text-[clamp(2rem,5vw,3.5rem)] font-medium leading-[1.1] tracking-tight text-ink">
@@ -70,7 +70,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                   {/* Edition caption in the frame's margin */}
                   <div
                     aria-hidden="true"
-                    className="mt-3 flex items-center justify-between px-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/35"
+                    className="mt-3 flex items-center justify-between px-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink/65"
                   >
                     <span>{project.name}</span>
                     <span style={serif} className="text-[13px] normal-case tracking-normal">
@@ -87,7 +87,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                 >
                   <div className="mb-5 flex items-center gap-3">
                     <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-ink/45">
+                    <span className="font-mono text-[11px] uppercase tracking-widest text-ink/65">
                       {tr(project.serviceTitle, lang)} · {tr(project.status, lang)}
                     </span>
                   </div>
@@ -117,7 +117,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                           project.name
                         )}
                       </h3>
-                      <p className="mt-1 text-sm font-medium text-ink/40">
+                      <p className="mt-1 text-sm font-medium text-ink/65">
                         {tr(project.subtitle, lang)}
                       </p>
                     </div>
@@ -130,7 +130,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-full border border-ink/15 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-ink/50"
+                        className="rounded-full border border-ink/15 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-ink/65"
                       >
                         {tag}
                       </span>
